@@ -4,8 +4,8 @@
 
 | File | Unit | Source | Used for |
 |---|---|---|---|
-| `firm_day_level_with_AR_with_ONE.csv` | firm × calendar day, 49 firms as delivered (63,945 rows, including zero-coverage days) | Firm-day panel built from BIGKinds news (Korea Press Foundation, retrieved December 2025) and daily closing prices | all tables and figures |
-| `final_article_level_dataset.csv` | article × firm (608,532 rows as delivered) | BIGKinds; KR-FinBERT-SC class probabilities | topic labels (Eq. 2; Appendix Table C3), article counts (Table 1) |
+| `firm_day_level_with_AR_with_ONE.csv` | firm × trading day, 49 firms as delivered (63,945 rows, including zero-coverage days) | Firm-day panel built from BIGKinds news (Korea Press Foundation, retrieved December 2025) and individual KRX closing prices (as identified in the source codebook) | all tables and figures |
+| `final_article_level_dataset.csv` | article × firm (608,532 rows as delivered) | BIGKinds; KR-FinBERT-SC class probabilities | topic labels (Eq. 2; Appendix Table A2), article counts (Table 1) |
 | `kospi_daily.csv` | trading day, 2021-01-04 to 2026-02-27 (1,263 days) | KOSPI composite index daily closes, downloaded from Investing.com (kr.investing.com/indices/kospi-historical-data) | market benchmark |
 
 `kospi_daily.csv` may be a two-column file (`date,close`) or one or more Investing.com exports saved as
@@ -13,7 +13,7 @@
 and are not redistributed.
 
 The analysis sample is the 48 KOSPI-listed firms of the panel (ticker suffix `.KS`); `00a_kospi_benchmark.py`
-drops any firm listed on another market. Variable definitions are in Appendix A of the manuscript.
+drops any firm listed on another market. Variable definitions are in Section 2 and the original codebook. There is no reconstructed market-cap ranking rule. The original KOSPI CSV and licensed article file are not included in the repository. Raw inputs are available subject to the applicable data-provider terms; requests may be directed to the author. Individual stock-price download platform and corporate-action adjustment status are not documented in the available codebook. Price returns are computed from closing-price ratios, not dividend reinvestment. The independent audit can run with the firm-day input alone. See `../README.md`.
 
 ## Derived files (`data/derived/`, created by the scripts)
 
